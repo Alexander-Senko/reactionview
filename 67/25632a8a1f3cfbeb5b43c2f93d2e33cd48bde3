@@ -1,0 +1,23 @@
+lib/reactionview.rb
+  s_588c3f64aabd75::t_c1526481c5bfe2 4
+test/reactionview/loading_test.rb
+  s_588c3f64aabd75::t_68d2f2f80d49f5 41,51,53-54
+  s_588c3f64aabd75::t_df18795dd6fea1 6,11-14,25-34,37-38,40,42-47,49
+  s_588c3f64aabd75::t_73de383d9ddf4a 1-5,7-10,15-24,35-36,39,48,50,52,55-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6725632a8a1f3cfbeb5b43c2f93d2e33cd48bde3",
+  "prompts": {},
+  "sessions": {
+    "s_588c3f64aabd75": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "f4f239f2-f354-493a-bd45-dbcf5fe06b2a",
+        "model": "unknown"
+      },
+      "human_author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  }
+}
