@@ -1,0 +1,20 @@
+test/reactionview_test.rb
+  s_588c3f64aabd75::t_8a3472c00291b4 4-5,11-18
+  s_588c3f64aabd75::t_eb41672be5077f 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8a1e21f4d28e98d17d98cab2e6c57230a5fdf7c6",
+  "prompts": {},
+  "sessions": {
+    "s_588c3f64aabd75": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "f4f239f2-f354-493a-bd45-dbcf5fe06b2a",
+        "model": "unknown"
+      },
+      "human_author": "Alexander Senko <Alexander.Senko@gmail.com>"
+    }
+  }
+}
